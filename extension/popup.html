@@ -1,0 +1,5 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><link rel="stylesheet" href="style.css"><title>MailPulse</title></head><body>
+<header><h1>MailPulse <small>4.0</small></h1><p>Disclosed image-load receipts</p></header>
+<section><label for="url">Backend URL</label><input id="url" value="http://127.0.0.1:5000"><label for="key">Setup key (public server only)</label><input id="key" type="password" autocomplete="off"><button id="connect">Connect</button></section>
+<section><label for="label">Local email label</label><input id="label" placeholder="Internship test" maxlength="100"><label class="check"><input type="checkbox" id="consent"> Recipient has agreed to image-load tracking.</label><button id="create" disabled>Create draft</button><button id="refresh" class="secondary">Refresh</button></section>
+<p id="status" role="status"></p><div id="list"></div><footer>Image loads are not proof of reading or recipient identity. Receipts expire after seven days.</footer><script src="popup.js"></script></body></html>
